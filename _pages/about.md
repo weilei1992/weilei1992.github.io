@@ -40,6 +40,7 @@ Full publication list at [Google Scholar](https://scholar.google.com.hk/citation
 
 ## Selected published articles
 
+1. **Lei Wei**\*, Yixin Zhao\*. [We still need to know what we’re looking for: building AI virtual cells grounded in biological reality](https://doi.org/10.3724/NBB-20260011). *National Biology Briefing*, 2026.
 1. Yubo Zhao, Duozhi Sun, Minsheng Hao, Yifan Xiong, Chen Li, Tieliang Gong, **Lei Wei**\*, Xuegong Zhang\*. [Interpretable attention probing reveals model-specific perceptions of cell states in single-cell foundation models](https://doi.org/10.1016/j.patter.2026.101716). *Patterns*, 2026.
 1. Tianhong Zhou, Yixin Chen\*, Yingtao Zhu, Jinmeng Jia, Xuegong Zhang, **Lei Wei**\*. [Cross-dataset annotation harmonization for cell-type hierarchy construction](https://doi.org/10.1093/bioinformatics/btag506). *Bioinformatics*, 2026.
 1. Ziting Zhang#, **Lei Wei**#, Wenxu Wu, Hai Qi, Xiaowo Wang. [Cross-task interpretability through unified modeling reveals a universal shortcut bias in neoantigen prediction](https://doi.org/10.1016/j.xgen.2026.101214). *Cell Genomics*, 2026.
