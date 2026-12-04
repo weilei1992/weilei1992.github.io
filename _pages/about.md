@@ -34,14 +34,13 @@ Full publication list at [Google Scholar](https://scholar.google.com.hk/citation
 ## Works I love but are still waiting for acceptance
 
 1. [Autoregressive forecasting of future single-cell state transitions](https://www.biorxiv.org/content/10.64898/2026.02.08.704720.full.pdf).
-1. [How different AI models understand cells differently](https://www.biorxiv.org/content/biorxiv/early/2026/01/30/2026.01.29.702682.full.pdf).
-2. [Unified multimodal learning enables generalized cellular response prediction to diverse perturbations](https://www.biorxiv.org/content/biorxiv/early/2026/01/24/2025.11.13.688367.full.pdf).
 6. [CellTok: Early-Fusion Multimodal Large Language Model for Single-Cell Transcriptomics via Tokenization](https://www.biorxiv.org/content/10.1101/2025.10.22.684047.full.pdf).
 7. [Querying functional and structural niches on spatial transcriptomics data](https://arxiv.org/pdf/2410.10652).
 8. [Benchmarking AI Models for In Silico Gene Perturbation of Cells](https://www.biorxiv.org/content/biorxiv/early/2024/12/22/2024.12.20.629581.full.pdf).
 
 ## Selected published articles
 
+1. Yubo Zhao, Duozhi Sun, Minsheng Hao, Yifan Xiong, Chen Li, Tieliang Gong, **Lei Wei**\*, Xuegong Zhang\*. [Interpretable attention probing reveals model-specific perceptions of cell states in single-cell foundation models](https://doi.org/10.1016/j.patter.2026.101716). *Patterns*, 2026.
 1. Tianhong Zhou, Yixin Chen\*, Yingtao Zhu, Jinmeng Jia, Xuegong Zhang, **Lei Wei**\*. [Cross-dataset annotation harmonization for cell-type hierarchy construction](https://doi.org/10.1093/bioinformatics/btag506). *Bioinformatics*, 2026.
 1. Ziting Zhang#, **Lei Wei**#, Wenxu Wu, Hai Qi, Xiaowo Wang. [Cross-task interpretability through unified modeling reveals a universal shortcut bias in neoantigen prediction](https://doi.org/10.1016/j.xgen.2026.101214). *Cell Genomics*, 2026.
 1. Qiuchen Meng, Xinze Wu, Wenchang Chen, Yubo Zhao, Chen Li, Zheng Wei, Xiaocheng Zeng, Jiaqi Li, Xi Xi, Sijie Chen, Catherine Zhang, Shengquan Chen, Jiaqi Li, Xiaowo Wang, Rui Jiang, **Lei Wei**\*, Xuegong Zhang\*. [A generic reference defined by consensus peaks for single-cell ATAC-seq data analysis](https://www.nature.com/articles/s41467-026-69461-6). *Nature Communications*, 2026.
